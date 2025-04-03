@@ -201,6 +201,4 @@ En las fechas establecidas (como el 5 y el 20 de cada mes), se crea un registro 
 
 Integrantes del Proyecto:
 
-Mateo Vergara ID - 840862,
-David Leal ID - 783611,
-Miguel Fuentes ID - 815538.
+Miguel Fuentes ID - 815538
