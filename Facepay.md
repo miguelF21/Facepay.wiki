@@ -124,6 +124,10 @@ Docker: Contenedores para cada servicio (backend, frontend, base de datos, servi
 
 ## 3.3. Selección del Lenguaje de Programación y Framework
 
+
+![image](https://github.com/user-attachments/assets/6c984dcf-66bd-4cd6-a63a-89e1353f7003)
+
+
 **Lenguaje de Programación:** Python
 
 Python es un lenguaje de alto nivel, fácil de aprender y con una sintaxis limpia. Su amplia comunidad y gran cantidad de librerías lo hacen ideal para el desarrollo rápido de aplicaciones complejas y escalables.
@@ -196,7 +200,7 @@ De forma periódica (por ejemplo, quincenal o mensual), se procesan los registro
 
 En las fechas establecidas (como el 5 y el 20 de cada mes), se crea un registro en la tabla de Pagos para reflejar que se ha efectuado el pago correspondiente al período de nómina.
 
-![image](https://github.com/user-attachments/assets/c3492d78-7794-4b6f-8b1d-4eb6f0c7a227)
+
 
 
 
