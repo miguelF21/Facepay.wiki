@@ -200,6 +200,7 @@ De forma periódica (por ejemplo, quincenal o mensual), se procesan los registro
 
 En las fechas establecidas (como el 5 y el 20 de cada mes), se crea un registro en la tabla de Pagos para reflejar que se ha efectuado el pago correspondiente al período de nómina.
 
+![image](https://github.com/user-attachments/assets/07531718-1eeb-4430-b26a-0e9756ed610d)
 
 
 
