@@ -52,6 +52,9 @@ Automatizar el registro de asistencia mediante reconocimiento facial y, a partir
 
 **Administrador de RRHH:** Consulta y valida los registros de asistencia y nómina.
 
+![image](https://github.com/user-attachments/assets/94d13d9a-3c9f-48f4-b445-3f9db368255d)
+
+
 
 ### Sistema Central:
 
