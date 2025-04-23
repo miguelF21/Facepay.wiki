@@ -94,6 +94,9 @@ Como empleado,
 Quiero recibir notificaciones cuando se realice un pago,
 Para estar informado sobre mi nómina.
 
+![image](https://github.com/user-attachments/assets/b5630d6a-b9d0-4877-add6-20796b5ac778)
+
+
 ### Vista Arquitectónica de Descomposición y Breve Descripción de Módulos/Submódulos
 **Vista Arquitectónica:**
 
